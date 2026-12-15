@@ -22,7 +22,8 @@ Repo ini **khusus untuk latihan di lingkungan lab resmi CEH Engage / iLabs milik
 
 ## ✨ Fitur
 
-- 🔍 **Pencarian pintar** — cari pakai topik, tool, IP, format jawaban, atau **tempel langsung kalimat soal aslinya**; hasil diurutkan berdasarkan relevansi.
+- 📑 **Dua mode: Open Book + Cheatsheet** — tab *Open Book* berisi 60 challenge; tab *Cheatsheet* berisi referensi command CEH v13 praktik (scanning, brute force, hash cracking, remote access, stego, kripto, malware, Wireshark, wireless, web) — lihat juga versi markdown di [`CHEATSHEET.md`](CHEATSHEET.md).
+- 🔍 **Pencarian pintar** — cari pakai topik, tool, IP, format jawaban, atau **tempel langsung kalimat soal aslinya**; hasil diurutkan berdasarkan relevansi. Di tab Cheatsheet, kotak yang sama memfilter bagian materi.
 - 🌐 **Soal asli (EN) + terjemahan** — setiap challenge menyimpan teks soal versi lab, jadi mudah dicocokkan.
 - 🎯 **"Cari di output"** — penunjuk tepat ke baris/kolom/field tempat jawaban berada, supaya tidak perlu mengubek output panjang.
 - 🏷️ **Status jawaban** — label *pasti / verifikasi / scan live* di tiap challenge.
@@ -89,8 +90,11 @@ Atau host statis via GitHub Pages: **Settings → Pages → Branch: main → /(r
 
 ```
 .
-├── index.html     # aplikasi open-book (semua data challenge ada di dalamnya)
-└── README.md
+├── index.html             # aplikasi web: tab Open Book (60 challenge) + tab Cheatsheet
+├── CHEATSHEET.md          # cheatsheet command CEH v13 praktik (versi markdown)
+├── CEH_Engage_OpenBook.md # sumber data challenge
+├── README.md
+└── LICENSE
 ```
 
 Semua data challenge (soal, jawaban, command, penunjuk output) tersimpan sebagai JSON di dalam `index.html` — mudah diedit langsung di blok `<script type="application/json" id="data">`.
